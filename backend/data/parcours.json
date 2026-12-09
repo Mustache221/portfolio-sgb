@@ -1,26 +1,38 @@
 [
   {
-    "date": "En cours",
-    "titre": "Master 2 Smart & Green Building",
-    "etablissement": "Formation supérieure",
-    "description": "Approfondissement des systèmes intelligents du bâtiment, de l’automatisation et de la performance énergétique."
+    "date": "2025 – 2028",
+    "titre": "Bac+5 Smart & Green Building",
+    "etablissement": "ESIEE-IT · Pontoise",
+    "description": "Automatisation, modélisation physique et systèmes embarqués ; gestion et régulation de l’énergie, éclairage et thermique ; diagnostic de performance énergétique ; sécurité intelligente, objets connectés, intelligence artificielle et management de projet."
   },
   {
-    "date": "Diplôme obtenu",
+    "date": "2021 – 2024",
     "titre": "BUT Génie Électrique et Informatique Industrielle (GEII)",
-    "etablissement": "Formation universitaire",
-    "description": "Formation en génie électrique, informatique industrielle, automatismes et systèmes techniques."
+    "etablissement": "IUT de Saint-Dié-des-Vosges",
+    "description": "Conception, vérification et intégration de systèmes industriels, réalisation de schémas électriques et programmation d’automates."
   },
   {
-    "date": "Expérience professionnelle",
-    "titre": "Automaticien en alternance — génie climatique",
-    "etablissement": "Process Energy · Gérardmer",
-    "description": "Programmation et mise en service de systèmes de régulation CVC et de GTB. Travail avec des équipements Siemens (DXR2, PXC4/PXC5), le logiciel ABT et la supervision Panorama."
+    "date": "Depuis septembre 2025",
+    "titre": "Automaticien — alternance",
+    "etablissement": "Eiffage Énergie · Ludres",
+    "description": "Supervision des installations techniques via Panorama E2, paramétrage de compteurs, adressage Modbus/BACnet/TCP-IP, intégration des données, suivi des alarmes, diagnostic et mise en service de systèmes GTB/GTC."
   },
   {
-    "date": "Stage",
-    "titre": "Stage en environnement technique",
-    "etablissement": "CashDev",
-    "description": "Expérience en entreprise dans le domaine des machines de gestion et de traitement des espèces."
+    "date": "Septembre 2023 – septembre 2025",
+    "titre": "Automaticien — alternance / CDD",
+    "etablissement": "Vinci Energies · Gérardmer",
+    "description": "Programmation, paramétrage et mise en service d’automates et régulateurs (Siemens, Distech, Sofrel, TREND), développement d’interfaces homme-machine et supervision, intégration d’équipements de terrain."
+  },
+  {
+    "date": "Avril – juin 2023",
+    "titre": "Stage en électronique",
+    "etablissement": "Cash-Dev · Vagney",
+    "description": "Création d’un banc de test, réalisation de PCB, programmation en C++ et assemblage et test de cartes."
+  },
+  {
+    "date": "Juin – août 2022",
+    "titre": "Monteur-câbleur — CDD",
+    "etablissement": "Varem · Padoue, Italie",
+    "description": "Préparation d’une installation, choix des emplacements et réalisation de raccordements électriques."
   }
 ]
