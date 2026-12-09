@@ -1,6 +1,39 @@
 [
   {
-    "groupe": "Smart Building",
-    "items": []
+    "groupe": "Automatisme & régulation",
+    "items": [
+      "Programmation et paramétrage d’automates et régulateurs",
+      "Siemens",
+      "Distech",
+      "Sofrel",
+      "TREND"
+    ]
+  },
+  {
+    "groupe": "GTB / GTC & supervision",
+    "items": [
+      "Panorama E2",
+      "Supervision des installations techniques",
+      "Gestion des alarmes et diagnostic",
+      "Mise en service de systèmes GTB/GTC"
+    ]
+  },
+  {
+    "groupe": "Réseaux & communication",
+    "items": [
+      "Modbus",
+      "BACnet",
+      "TCP/IP",
+      "Adressage et intégration des équipements"
+    ]
+  },
+  {
+    "groupe": "Électricité & électronique",
+    "items": [
+      "Réalisation de schémas électriques",
+      "Chiffrage de projets électricité et automatisme",
+      "Conception et test de PCB",
+      "Programmation C++"
+    ]
   }
 ]
