@@ -1,12 +1,12 @@
 {
   "nom": "Moustapha Badiane",
-  "titre": "Automaticien · Master 2 Smart & Green Building",
-  "accroche": "Automaticien en alternance chez Eiffage Énergie et étudiant en Master 2 Smart & Green Building à ESIEE-IT, je travaille sur la supervision, la régulation et l’intégration des systèmes techniques du bâtiment.",
+  "titre": "Master 2 Smart & Green Building · Génie électrique et automatisme",
+  "accroche": "Mon parcours associe le génie électrique et informatique industrielle à l’automatisation des bâtiments. Je m’intéresse à la supervision, à la régulation et à l’intégration des systèmes techniques pour rendre les bâtiments plus intelligents et plus performants.",
   "github": "https://github.com/Mustache221",
-  "email": "moustaphabadiane001@gmail.com",
-  "telephone": "07 66 81 99 57",
+  "email": "",
+  "telephone": "",
   "linkedin": "",
-  "localisation": "Île-de-France · Grand Est",
-  "apropos": "Mon parcours associe le génie électrique et informatique industrielle à l’automatisation des bâtiments. Mes expériences m’ont amené à intervenir sur la supervision, les communications Modbus et BACnet, le paramétrage de compteurs et l’intégration d’équipements techniques dans des systèmes GTB/GTC.",
+  "localisation": "France",
+  "apropos": "Titulaire d’un BUT Génie Électrique et Informatique Industrielle, je poursuis un parcours en Smart & Green Building. Mes expériences en automatisme et génie climatique m’ont permis de travailler sur des systèmes de GTB/GTC, des régulateurs Siemens, la supervision Panorama, ainsi que des communications BACnet, Modbus et KNX.",
   "cv": ""
 }
