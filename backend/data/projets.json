@@ -1,1 +1,47 @@
-[]
+[
+  {
+    "slug": "gtb-rochling-maxeville",
+    "titre": "GTB — Restructuration et extension d’un site industriel",
+    "annee": "Expérience professionnelle",
+    "resume": "Participation à un projet de restructuration et d’extension d’un bâtiment industriel à Maxéville, avec une gestion technique du bâtiment basée sur des équipements Siemens.",
+    "contexte": "Le projet concerne le pilotage des installations techniques du bâtiment, notamment les équipements CVC et les systèmes de régulation.",
+    "objectifs": "Intégrer les régulateurs et équipements au système de GTB, assurer les échanges de données et contribuer à la supervision des installations.",
+    "demarche": "Travail autour des régulateurs Siemens DXR2 et PXC4/PXC5, du paramétrage avec ABT, de la supervision Panorama et des communications BACnet/IP et KNX.",
+    "resultat": "Cette expérience a permis de mettre en pratique l’intégration d’équipements, le paramétrage de régulateurs et le diagnostic des échanges entre systèmes.",
+    "tags": [
+      "GTB",
+      "Automatisme",
+      "CVC"
+    ],
+    "technos": [
+      "Siemens DXR2",
+      "PXC4/PXC5",
+      "ABT",
+      "Panorama",
+      "BACnet/IP",
+      "KNX"
+    ]
+  },
+  {
+    "slug": "prototype-testeur-cables",
+    "titre": "Prototype de testeur de câbles",
+    "annee": "Projet électronique",
+    "resume": "Conception d’un prototype de testeur de câbles reposant sur un microcontrôleur et des circuits d’extension d’entrées/sorties.",
+    "contexte": "Le projet vise à faciliter le contrôle de continuité et l’identification des connexions d’un câble.",
+    "objectifs": "Développer une solution embarquée capable de piloter plusieurs entrées/sorties et de présenter les informations à l’utilisateur.",
+    "demarche": "Étude et intégration d’un microcontrôleur STM32, de circuits MCP23017 et d’un écran OLED SSD1306. Des environnements Arduino et PlatformIO ont également été utilisés au cours des développements électroniques.",
+    "resultat": "Prototype en cours de développement ; les essais et performances finales restent à documenter.",
+    "tags": [
+      "Électronique",
+      "Systèmes embarqués",
+      "Prototype"
+    ],
+    "technos": [
+      "STM32",
+      "MCP23017",
+      "SSD1306",
+      "I²C",
+      "C/C++"
+    ]
+  }
+]
