@@ -14,11 +14,12 @@ export default function APropos() {
         <>
           <p className="hero-copy">{profil.data.apropos}</p>
           <div className="contact-details">
-            <h2>Me contacter</h2>
-            <p><a href={`mailto:${profil.data.email}`}>{profil.data.email}</a></p>
-            <p><a href={`tel:${profil.data.telephone.replaceAll(" ", "")}`}>{profil.data.telephone}</a></p>
-            <p>{profil.data.localisation}</p>
-            <p><a href={profil.data.github} target="_blank" rel="noreferrer">GitHub ↗</a></p>
+            <h2>Me retrouver</h2>
+            {profil.data.email && <p><a href={`mailto:${profil.data.email}`}>{profil.data.email}</a></p>}
+            {profil.data.telephone && <p><a href={`tel:${profil.data.telephone.replaceAll(" ", "")}`}>{profil.data.telephone}</a></p>}
+            {profil.data.localisation && <p>{profil.data.localisation}</p>}
+            {profil.data.github && <p><a href={profil.data.github} target="_blank" rel="noreferrer">GitHub ↗</a></p>}
+            {profil.data.linkedin && <p><a href={profil.data.linkedin} target="_blank" rel="noreferrer">LinkedIn ↗</a></p>}
           </div>
         </>
       )}
