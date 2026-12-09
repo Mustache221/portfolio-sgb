@@ -1,0 +1,16 @@
+@baseUrl = http://localhost:3000
+
+### Santé de l'API
+GET {{baseUrl}}/api/sante
+
+### Profil
+GET {{baseUrl}}/api/profil
+
+### Projets
+GET {{baseUrl}}/api/projets
+
+### Compétences
+GET {{baseUrl}}/api/competences
+
+### Parcours
+GET {{baseUrl}}/api/parcours

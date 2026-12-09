@@ -1,0 +1,39 @@
+[
+  {
+    "groupe": "Automatisme et régulation",
+    "items": [
+      "Automatisation des installations CVC",
+      "Régulateurs Siemens DXR2",
+      "Contrôleurs Siemens PXC4 / PXC5",
+      "Paramétrage avec Siemens ABT"
+    ]
+  },
+  {
+    "groupe": "GTB / GTC et supervision",
+    "items": [
+      "Supervision Panorama",
+      "Gestion technique du bâtiment",
+      "Suivi et diagnostic des installations",
+      "Régulation des centrales de traitement d’air"
+    ]
+  },
+  {
+    "groupe": "Réseaux et communication",
+    "items": [
+      "BACnet IP",
+      "Modbus",
+      "KNX",
+      "Réseaux TCP/IP"
+    ]
+  },
+  {
+    "groupe": "Électronique et systèmes embarqués",
+    "items": [
+      "Microcontrôleurs STM32",
+      "ESP32 et Arduino",
+      "Bus I²C et extensions MCP23017",
+      "Écrans OLED SSD1306",
+      "Programmation C/C++"
+    ]
+  }
+]
