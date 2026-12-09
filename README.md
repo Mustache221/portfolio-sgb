@@ -1,36 +1,48 @@
 # Portfolio — Badiane Moustapha
 
-Portfolio personnel de **Badiane Moustapha**, étudiant en **Master 2 Smart & Green Building (SGB)**.
+Portfolio de **Badiane Moustapha**, étudiant en **Master 2 Smart & Green Building (SGB)**.
 
-## Présentation
+## Architecture
 
-Ce projet présente mon parcours, mes compétences et les projets réalisés pendant le Master 2 SGB. L'interface utilise une identité visuelle sombre, une mise en page responsive et un mode clair/sombre.
+- `frontend/` : application React 19 + Vite + React Router.
+- `backend/` : API Node.js 22 + Express 5.
+- `backend/data/*.json` : contenu du portfolio, sans base de données.
+- `docs/PROMPTS.md` : prompts et consignes de réalisation.
 
-## Technologies
+## Lancer en local
 
-- React 19
-- Vite
-- JavaScript
-- CSS
-
-## Lancer le projet en local
-
+Terminal 1 — API :
 ```bash
+cd backend
 npm install
 npm run dev
-```
+``
 
-Pour générer la version de production :
-
+Terminal 2 — site :
 ```bash
-npm run build
-npm run preview
-```
+cd frontend
+npm install
+npm run dev
+``
 
-## Personnalisation du contenu
+L'API répond sur `http://localhost:3000/api/sante` et Vite sur `http://localhost:5173`.
 
-Les informations du profil, les projets et les compétences sont centralisés dans `src/data/portfolio.json`. Les fiches projets seront renseignées à partir des réalisations réellement effectuées pendant le Master.
+## Routes API
 
-## Déploiement
+- `GET /api/profil`
+- `GET /api/projets`
+- `GET /api/projets/:slug`
+- `GET /api/competences`
+- `GET /api/parcours`
 
-Le site n'est pas encore déployé. Le déploiement Vercel sera réalisé après validation du contenu et du build de production.
+## Déploiement Vercel
+
+Créer deux projets Vercel depuis ce dépôt :
+1. Backend : Root Directory = `backend`, variable `FRONTEND_URL` = URL publique du frontend.
+2. Frontend : Root Directory = `frontend`, variable `VITE_API_URL` = URL publique du backend suivie de `/api`.
+
+Le fichier `frontend/vercel.json` assure le routage des URL React côté client. Le site n'est pas encore publié.
+
+## Contenu à compléter
+
+Les projets, compétences détaillées, coordonnées publiques et CV doivent être renseignés à partir des informations réelles de l'étudiant. Aucun projet ou résultat n'est inventé.
