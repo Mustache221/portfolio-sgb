@@ -1,39 +1,39 @@
 [
   {
-    "groupe": "Automatisme & régulation",
+    "groupe": "Automatisme et régulation",
     "items": [
-      "Programmation et paramétrage d’automates et régulateurs",
-      "Siemens",
-      "Distech",
-      "Sofrel",
-      "TREND"
+      "Automatisation des installations CVC",
+      "Régulateurs Siemens DXR2",
+      "Contrôleurs Siemens PXC4 / PXC5",
+      "Paramétrage avec Siemens ABT"
     ]
   },
   {
-    "groupe": "GTB / GTC & supervision",
+    "groupe": "GTB / GTC et supervision",
     "items": [
-      "Panorama E2",
-      "Supervision des installations techniques",
-      "Gestion des alarmes et diagnostic",
-      "Mise en service de systèmes GTB/GTC"
+      "Supervision Panorama",
+      "Gestion technique du bâtiment",
+      "Suivi et diagnostic des installations",
+      "Régulation des centrales de traitement d’air"
     ]
   },
   {
-    "groupe": "Réseaux & communication",
+    "groupe": "Réseaux et communication",
     "items": [
+      "BACnet IP",
       "Modbus",
-      "BACnet",
-      "TCP/IP",
-      "Adressage et intégration des équipements"
+      "KNX",
+      "Réseaux TCP/IP"
     ]
   },
   {
-    "groupe": "Électricité & électronique",
+    "groupe": "Électronique et systèmes embarqués",
     "items": [
-      "Réalisation de schémas électriques",
-      "Chiffrage de projets électricité et automatisme",
-      "Conception et test de PCB",
-      "Programmation C++"
+      "Microcontrôleurs STM32",
+      "ESP32 et Arduino",
+      "Bus I²C et extensions MCP23017",
+      "Écrans OLED SSD1306",
+      "Programmation C/C++"
     ]
   }
 ]
